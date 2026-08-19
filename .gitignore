@@ -25,3 +25,11 @@ project_store/
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Virtual Environments
+venv/
+env/
