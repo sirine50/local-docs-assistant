@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak
+venv.bak
+
+# Node & Frontend
+node_modules/
+dist/
+.vite/
+.env.local
+
+# Local Vector Database & Stores
+project_store/
+*.pkl
+*.json
+*.index
+
+# OS Files
+.DS_Store
+Thumbs.db
